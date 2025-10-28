@@ -25,7 +25,7 @@ app.use(express.json());
 // MongoDB Connection
 const connectDB = async () => {
   try {
-    await mongoose.connect('mongodb://localhost:27017/ecommerce-dashboard', {
+    await mongoose.connect('mongodb://127.0.0.1:27017/ecommerce-dashboard', {
       useNewUrlParser: true,
       useUnifiedTopology: true
     });
